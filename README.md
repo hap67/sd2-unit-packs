@@ -14,4 +14,14 @@ Each version of a pack gets a release of its own under [Releases](https://github
 
 Each release lists the pack's units, with the source and license of every model.
 
+## License
+
+Unless a release says otherwise for a model, the models are our own:
+
+© 5th Imperium Software. Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): credit us, and don't sell these models, files made from them, or prints of them.
+
+**Extra permission:** you may use these models, changed or not, as part of a mod or a game, including one you charge for, as long as you credit us and the models aren't sold or offered on their own.
+
+For anything else, contact us: https://5th-imperium.com/support/
+
 Steel Division 2 is a game by Eugen Systems. SD2 Mod Studio and these packs are not made or endorsed by Eugen Systems.
