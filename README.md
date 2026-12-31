@@ -2,7 +2,8 @@
 
 New vehicles for Steel Division 2, ready to use in your own mods with [SD2 Mod Studio](https://5th-imperium.com/apps/sd2-mod-studio/).
 
-**Coming soon:** no pack has been released here yet.
+- [Titans of War](https://github.com/hap67/sd2-unit-packs/releases/tag/pack-titans-of-war-v15): 26 super-heavy tanks, late-war prototypes and first tanks of the Cold War ([vehicles](https://5th-imperium.com/apps/sd2-mod-studio/unit-packs/titans-of-war/))
+- [Misc](https://github.com/hap67/sd2-unit-packs/releases/tag/pack-misc-v15): 11 light and medium vehicles, tank destroyers and trial vehicles ([vehicles](https://5th-imperium.com/apps/sd2-mod-studio/unit-packs/misc/))
 
 Each version of a pack gets a release of its own under [Releases](https://github.com/hap67/sd2-unit-packs/releases). A new version of the app doesn't change a pack's download.
 
